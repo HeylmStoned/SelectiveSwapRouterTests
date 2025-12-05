@@ -1,0 +1,23 @@
+# Hardhat
+node_modules
+cache
+artifacts
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage
+coverage.json

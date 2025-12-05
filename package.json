@@ -1,0 +1,23 @@
+{
+  "name": "selective-tax-router-tests",
+  "version": "1.0.0",
+  "description": "Test suite for SelectiveTaxRouter - Uniswap V3 router with per-token tax",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:local": "hardhat test test/SelectiveTaxRouter.local.test.js",
+    "test:swap": "hardhat test test/SelectiveTaxRouter.swap.test.js"
+  },
+  "author": "@alex_devs_",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^3.4.2",
+    "@uniswap/v3-core": "^1.0.1",
+    "@uniswap/v3-periphery": "^1.4.4",
+    "dotenv": "^16.3.1"
+  }
+}
